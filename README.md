@@ -24,21 +24,21 @@ Download food_establishment_inpsection_scoes.csv from Kaggle (2023-2026 data) an
 ## Example output
 Listed below is 15 places that have scored above a 96, are located in the allowed zip codes, and have been classified by cuisine.
 
-Drury Inn|78752|100.0 | Hotel
-Calderon Curations|78758|99.0 | American
+Drury Inn|78752|100.0 | None
+Calderon Curations|78758|99.0 | None
 TCBY|78701|97.0 | Dessert
 Taco Bell #30150|78753|100.0 | Mexican
-Banquets Marriott Hotel Austin Downtown|78701|99.0 | Hotel
-Shop 24|78701|96.0 | American
+Banquets Marriott Hotel Austin Downtown|78701|99.0 | None
+Shop 24|78701|96.0 | None
 OOB - Tortilleria Krystal|78753|96.0 | Mexican
 PF - Tokyo Gardens Catering, LLC|78660|98.0 | Asian
-River Oak Elementary|78758|98.0 | School
+River Oak Elementary|78758|98.0 | None
 PF - Starbucks Coffee #14446|78660|97.0 | Coffee/Cafe
-Fairmont Austin - Banquet Operation (Level 3,4,5)|78701|100.0 | Hotel
-PF - Brookhollow Elementary School|78660|99.0 | School
+Fairmont Austin - Banquet Operation (Level 3,4,5)|78701|100.0 | None
+PF - Brookhollow Elementary School|78660|99.0 | None
 Wholly Cow Burgers - Manchaca|78652|97.0 | Burgers
-Ashford Montessori|78660|100.0 | School
-Scruffy's Convenient Store|78701|98.0 | American
+Ashford Montessori|78660|100.0 | None
+Scruffy's Convenient Store|78701|98.0 | None
 
 ## AI Use Disclosure
 * **I used AI tools while completing this work:** Yes
