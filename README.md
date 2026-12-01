@@ -19,10 +19,7 @@ The [Food Establishment Inspection Scores]([https://www.kaggle.com/datasets/arte
 - Gemini LLM API
 
 ## How to run it
- where the data goes, which key to add in Colab
-Secrets (by its name, never the key itsel
-
-Priority uses Food Establishment Inspection Scores for Austin, TX from 2023-2026 in csv format pulled from Google Drive. The data is then filtered to only include inspections from 2026, the most recent data, so the amount is feasible. It then uses a Gemini API Key, specifically premium, and is called "PREMIUM_KEY".
+Download food_establishment_inpsection_scoes.csv from Kaggle (2023-2026 data) and upload to your Google Drive. Make sure it is located with in 3 folders deep. Open the notebook in Colab and add the "PREMIUM_KEY" API secret and give it notebook access. The data is filtered to only include inspections from 2026, the most recent data, so the amount is feasible and doable using the API key.
 
 ## Example output
 Listed below is 15 places that have scored above a 96, are located in the allowed zip codes, and have been classified by cuisine.
